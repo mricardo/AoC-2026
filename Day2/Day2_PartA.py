@@ -16,5 +16,3 @@ for instruction in program:
     position = new_position
 
 print(distance)
-
-    
